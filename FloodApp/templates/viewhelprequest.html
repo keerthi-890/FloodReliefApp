@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% block content %}
+<h4 class="mb-3">View Help Requests</h4>
+<div class="card p-3">
+  {% if users %}
+    <div class="table-responsive">
+      <table class="table">
+        <thead><tr><th>#</th><th>Name</th><th>Location</th><th>Help</th><th>Contact</th><th>Image</th></tr></thead>
+        <tbody>
+          {% for u in users %}
+          <tr>
+            <td>{{ u.id }}</td>
+            <td>{{ u.name }}</td>
+            <td>{{ u.location }}</td>
+            <td>{{ u.help }}</td>
+            <td>{{ u.contact }}</td>
+            <td>
+              {% if u.imagefile %}
+                <img src="{{ url_for('static', filename='images/' ~ u.imagefile) }}" style="height:50px;">
+              {% else %}-{% endif %}
+            </td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  {% else %}
+    <p class="text-muted">No requests.</p>
+  {% endif %}
+</div>
+{% endblock %}

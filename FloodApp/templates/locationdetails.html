@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block content %}
+<h4 class="mb-3">Location Details</h4>
+<div class="card p-3">
+  {% if users %}
+    <div class="table-responsive">
+      <table class="table table-striped">
+        <thead><tr><th>#</th><th>Name</th><th>Area</th><th>Location</th><th>Help</th></tr></thead>
+        <tbody>
+          {% for u in users %}
+          <tr>
+            <td>{{ u.id }}</td>
+            <td>{{ u.name }}</td>
+            <td>{{ u.area }}</td>
+            <td>{{ u.location }}</td>
+            <td>{{ u.help }}</td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  {% else %}
+    <p class="text-muted">No entries.</p>
+  {% endif %}
+</div>
+{% endblock %}

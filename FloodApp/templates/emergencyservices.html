@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="row justify-content-center">
+  <div class="col-md-6">
+    <div class="card p-4">
+      <h4>Emergency Contacts & Services Directory</h4>
+      <form method="post" action="{{ url_for('emergencyservices') }}">
+        <div class="mb-3">
+          <label class="form-label">Name / Agency</label>
+          <input name="name" class="form-control">
+        </div>
+        <div class="mb-3">
+          <label class="form-label">Area</label>
+          <input name="area" class="form-control">
+        </div>
+        <div class="mb-3">
+          <label class="form-label">Help Type</label>
+          <select name="help" class="form-select">
+            <option>Medical</option>
+            <option>Food</option>
+            <option>Evacuation</option>
+            <option>Rescue</option>
+          </select>
+        </div>
+        <div class="mb-3">
+          <label class="form-label">Contact</label>
+          <input name="contact" class="form-control">
+        </div>
+        <div class="d-flex justify-content-end">
+          <button class="btn btn-primary" type="submit">Save Contact</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>
+{% endblock %}

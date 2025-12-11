@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="hero text-center">
+  <div class="container">
+    <h1 class="display-6 mb-3">Machine Learning Powered Flood Relief Connection App</h1>
+    <p class="lead text-muted">Quickly connect flood-affected people with volunteers and relief services.</p>
+
+    <form method="post" action="{{ url_for('indexpage') }}">
+      <div class="row justify-content-center gy-3">
+        <div class="col-6 col-md-3">
+          <button type="submit" name="Submit" value="HOME" class="btn btn-outline-primary w-100">HOME</button>
+        </div>
+        <div class="col-6 col-md-3">
+          <button type="submit" name="Submit" value="REGISTRATION" class="btn btn-primary w-100">REGISTRATION</button>
+        </div>
+        <div class="col-6 col-md-3">
+          <button type="submit" name="Submit" value="USER LOGIN" class="btn btn-outline-primary w-100">USER LOGIN</button>
+        </div>
+        <div class="col-6 col-md-3">
+          <button type="submit" name="Submit" value="VOLUNTEER" class="btn btn-outline-secondary w-100">VOLUNTEER</button>
+        </div>
+      </div>
+    </form>
+  </div>
+</div>
+{% endblock %}

@@ -1,0 +1,46 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="row justify-content-center">
+  <div class="col-md-7">
+    <div class="card p-4">
+      <h4>Flood Alertment / Details</h4>
+      <form method="post" action="{{ url_for('floodalertment') }}">
+        <div class="mb-3">
+          <label class="form-label">Area</label>
+          <input name="area" class="form-control">
+        </div>
+        <div class="mb-3">
+          <label class="form-label">State</label>
+          <input name="state" class="form-control">
+        </div>
+        <div class="mb-3">
+          <label class="form-label">Country</label>
+          <input name="country" class="form-control" value="India">
+        </div>
+        <div class="row g-3">
+          <div class="col-md-4">
+            <label class="form-label">Date</label>
+            <input name="date" class="form-control" type="date">
+          </div>
+          <div class="col-md-4">
+            <label class="form-label">Month</label>
+            <input name="month" class="form-control" value="">
+          </div>
+          <div class="col-md-4">
+            <label class="form-label">Alert Level</label>
+            <select name="alert" class="form-select">
+              <option>Info</option>
+              <option>Watch</option>
+              <option>Warning</option>
+              <option>Severe</option>
+            </select>
+          </div>
+        </div>
+        <div class="mt-3 text-end">
+          <button class="btn btn-primary" type="submit">Save</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>
+{% endblock %}

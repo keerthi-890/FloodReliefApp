@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+{% block content %}
+<h4 class="mb-3">Location Tracking</h4>
+<div class="card p-3">
+  <form method="post" action="{{ url_for('locationtracking') }}">
+    <div class="row g-2 align-items-center">
+      <div class="col-md-6">
+        <input name="location" class="form-control" placeholder="Enter location to filter (exact match)">
+      </div>
+      <div class="col-md-2">
+        <button class="btn btn-primary" type="submit">Search</button>
+      </div>
+    </div>
+  </form>
+
+  <div class="mt-3">
+    {% if users %}
+      <div class="table-responsive">
+        <table class="table table-striped">
+          <thead><tr><th>#</th><th>Name</th><th>Area</th><th>Location</th><th>Help</th></tr></thead>
+          <tbody>
+            {% for u in users %}
+            <tr>
+              <td>{{ u.id }}</td>
+              <td>{{ u.name }}</td>
+              <td>{{ u.area }}</td>
+              <td>{{ u.location }}</td>
+              <td>{{ u.help }}</td>
+            </tr>
+            {% endfor %}
+          </tbody>
+        </table>
+      </div>
+    {% else %}
+      <p class="text-muted">No matching entries.</p>
+    {% endif %}
+  </div>
+</div>
+{% endblock %}

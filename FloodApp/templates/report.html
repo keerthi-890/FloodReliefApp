@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+{% block content %}
+<h4 class="mb-3">Flood Reports</h4>
+<div class="card p-3">
+  {% if users %}
+  <div class="table-responsive">
+    <table class="table table-striped">
+      <thead><tr><th>#</th><th>Area</th><th>State</th><th>Country</th><th>Date</th><th>Month</th><th>Alert</th></tr></thead>
+      <tbody>
+      {% for r in users %}
+      <tr>
+        <td>{{ r.id }}</td>
+        <td>{{ r.area }}</td>
+        <td>{{ r.state }}</td>
+        <td>{{ r.country }}</td>
+        <td>{{ r.date }}</td>
+        <td>{{ r.month }}</td>
+        <td>{{ r.alert }}</td>
+      </tr>
+      {% endfor %}
+      </tbody>
+    </table>
+  </div>
+  {% else %}
+    <p class="text-muted">No flood reports.</p>
+  {% endif %}
+</div>
+{% endblock %}

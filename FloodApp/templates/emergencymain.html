@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="row justify-content-center">
+  <div class="col-md-6">
+    <div class="card p-4">
+      <h4>Emergency Team Main Activity</h4>
+      <form method="post" action="{{ url_for('emergencymain') }}">
+        <div class="d-grid gap-2">
+          <button class="btn btn-primary" name="Submit" value="Help Request">Help Request</button>
+          <button class="btn btn-outline-primary" name="Submit" value="Help Status">Help Status</button>
+          <button class="btn btn-outline-primary" name="Submit" value="Location Track">Location Track</button>
+          <button class="btn btn-outline-secondary" name="Submit" value="Report">Report</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>
+{% endblock %}
