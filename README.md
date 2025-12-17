@@ -1,7 +1,9 @@
 Flood Relief Application
+
      A full-stack web application designed to assist authorities, volunteers, and affected individuals during flood disasters by enabling real-time reporting, relief coordination, and resource management.
 
 Project Overview
+
      Floods cause severe damage to life and property. The "Flood Relief Application" aims to provide a centralized digital platform where:
         * Affected people can request help
         * Volunteers can register and provide assistance
@@ -9,6 +11,7 @@ Project Overview
      This application improves communication, speeds up rescue efforts, and ensures proper allocation of resources during flood emergencies.
 
 Objectives
+
      * Provide real-time flood incident reporting
      * Enable victims to request emergency help
      * Allow volunteers to register and participate
@@ -16,6 +19,7 @@ Objectives
      * Improve disaster response efficiency using technology
 
 Technologies Used
+
      Frontend
        * HTML5
        * CSS3
@@ -27,11 +31,13 @@ Technologies Used
        * MySQL (via XAMPP)
 
 Tools & Platforms
+
      * Visual Studio Code
      * XAMPP Server
      * Git & GitHub
 
 User Roles
+
      1. Admin
          * Manage users and volunteers
          * View flood reports
@@ -49,6 +55,7 @@ User Roles
          * Track help request status
 
  Application Features
+ 
     * User authentication (Login & Registration)
     * Flood incident reporting
     * Emergency help request system
@@ -58,12 +65,14 @@ User Roles
     * Secure data handling
 
 Security Features
+
     * Password-protected authentication
     * Role-based access control
     * Input validation
     * Secure database connectivity
 
 Future Enhancements
+
     * GPS-based flood location tracking
     * SMS and Email alerts
     * Mobile application version
